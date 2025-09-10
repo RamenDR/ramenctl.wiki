@@ -22,8 +22,6 @@ application` commands.
 ❌ validation failed (0 ok, 0 stale, 8 problem)
 ```
 
-Report: [ramen-not-deployed.tar.gz](ramen-not-deployed.tar.gz)
-
 ### Ramen not configured
 
 ```console
@@ -43,8 +41,6 @@ Report: [ramen-not-deployed.tar.gz](ramen-not-deployed.tar.gz)
 ❌ validation failed (18 ok, 0 stale, 5 problem)
 ```
 
-Report: [ramen-not-configured.tar.gz](ramen-not-configured.tar.gz)
-
 ### Ramen deployed and configured
 
 ```console
@@ -63,8 +59,6 @@ Report: [ramen-not-configured.tar.gz](ramen-not-configured.tar.gz)
 
 ✅ Validation completed (36 ok, 0 stale, 0 problem)
 ```
-
-Report: [ramen-deployed-and-configured.tar.gz](ramen-deployed-and-configured.tar.gz)
 
 ## validate application
 
@@ -88,8 +82,6 @@ Report: [ramen-deployed-and-configured.tar.gz](ramen-deployed-and-configured.tar
 ✅ Validation completed (21 ok, 0 stale, 0 problem)
 ```
 
-Report: [application-protected.tar.gz](application-protected.tar.gz)
-
 ### Application failing over
 
 ```console
@@ -109,8 +101,6 @@ Report: [application-protected.tar.gz](application-protected.tar.gz)
 
 ❌ validation failed (26 ok, 0 stale, 3 problem)
 ```
-
-Report: [application-failing-over.tar.gz](application-failing-over.tar.gz)
 
 ### Application failed over
 
@@ -132,8 +122,6 @@ Report: [application-failing-over.tar.gz](application-failing-over.tar.gz)
 ✅ Validation completed (21 ok, 0 stale, 0 problem)
 ```
 
-Report: [application-failedover.tar.gz](application-failedover.tar.gz)
-
 ### Application relocating
 
 ```console
@@ -154,8 +142,6 @@ Report: [application-failedover.tar.gz](application-failedover.tar.gz)
 ❌ validation failed (9 ok, 1 stale, 8 problem)
 ```
 
-Report: [application-relocating.tar.gz](application-relocating.tar.gz)
-
 ### Application relocated
 
 ```console
@@ -175,5 +161,3 @@ Report: [application-relocating.tar.gz](application-relocating.tar.gz)
 
 ✅ Validation completed (21 ok, 0 stale, 0 problem)
 ```
-
-Report: [application-relocated.tar.gz](application-relocated.tar.gz)
