@@ -1,5 +1,3 @@
-# Example runs
-
 This page contains examples runs for `validate clusters` and `validate
 application` commands.
 
